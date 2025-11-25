@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ADMIN\\source\\repos\\Math\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|c:\\users\\admin\\source\\repos\\math\\math\\demnguoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|solutionrelative:math\\demnguoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|c:\\users\\admin\\source\\repos\\math\\math\\mainf.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|solutionrelative:math\\mainf.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|c:\\users\\admin\\source\\repos\\math\\math\\mainf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|solutionrelative:math\\mainf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|c:\\users\\admin\\source\\repos\\math\\math\\dem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|solutionrelative:math\\dem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|C:\\Users\\ADMIN\\source\\repos\\Math\\math\\dem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|solutionrelative:math\\dem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|C:\\Users\\ADMIN\\source\\repos\\Math\\math\\hinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|solutionrelative:math\\hinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|c:\\users\\admin\\source\\repos\\math\\math\\chuyendoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|solutionrelative:math\\chuyendoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|C:\\Users\\ADMIN\\source\\repos\\Math\\math\\demnguoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|solutionrelative:math\\demnguoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|C:\\Users\\ADMIN\\source\\repos\\Math\\math\\phuongtrinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|solutionrelative:math\\phuongtrinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|C:\\Users\\ADMIN\\source\\repos\\Math\\math\\chuyendoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|solutionrelative:math\\chuyendoi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|C:\\Users\\ADMIN\\source\\repos\\Math\\math\\mainf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|solutionrelative:math\\mainf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|c:\\users\\admin\\source\\repos\\math\\math\\hinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|solutionrelative:math\\hinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|c:\\users\\admin\\source\\repos\\math\\math\\phuongtrinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62E78419-0117-4B1B-BF0F-D3BEC6F65330}|Math\\Math.csproj|solutionrelative:math\\phuongtrinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainF.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\MainF.cs",
+              "RelativeDocumentMoniker": "Math\\MainF.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\MainF.cs",
+              "RelativeToolTip": "Math\\MainF.cs",
+              "ViewState": "AgIAAGgCAAAAAAAAAAAUwHACAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-15T14:17:21.699Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dem.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\Dem.cs",
+              "RelativeDocumentMoniker": "Math\\Dem.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\Dem.cs",
+              "RelativeToolTip": "Math\\Dem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-15T14:31:55.898Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DemNguoc.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\DemNguoc.cs",
+              "RelativeDocumentMoniker": "Math\\DemNguoc.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\DemNguoc.cs",
+              "RelativeToolTip": "Math\\DemNguoc.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-14T10:38:51.932Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Hinh.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\Hinh.cs",
+              "RelativeDocumentMoniker": "Math\\Hinh.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\Hinh.cs",
+              "RelativeToolTip": "Math\\Hinh.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-14T15:53:33.687Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PhuongTrinh.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\PhuongTrinh.cs",
+              "RelativeDocumentMoniker": "Math\\PhuongTrinh.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\PhuongTrinh.cs",
+              "RelativeToolTip": "Math\\PhuongTrinh.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-15T14:29:29.406Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ChuyenDoi.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\ChuyenDoi.cs",
+              "RelativeDocumentMoniker": "Math\\ChuyenDoi.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\ChuyenDoi.cs",
+              "RelativeToolTip": "Math\\ChuyenDoi.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAAAGEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-15T14:21:46.151Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainF.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\MainF.Designer.cs",
+              "RelativeDocumentMoniker": "Math\\MainF.Designer.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\MainF.Designer.cs",
+              "RelativeToolTip": "Math\\MainF.Designer.cs",
+              "ViewState": "AgIAABoCAAAAAAAAAAAlwCYCAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-17T09:32:19.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ChuyenDoi.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\ChuyenDoi.cs",
+              "RelativeDocumentMoniker": "Math\\ChuyenDoi.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\ChuyenDoi.cs [Design]",
+              "RelativeToolTip": "Math\\ChuyenDoi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-15T14:26:07.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainF.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\MainF.cs",
+              "RelativeDocumentMoniker": "Math\\MainF.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\MainF.cs [Design]",
+              "RelativeToolTip": "Math\\MainF.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-10T05:01:54.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dem.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\Dem.cs",
+              "RelativeDocumentMoniker": "Math\\Dem.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\Dem.cs [Design]",
+              "RelativeToolTip": "Math\\Dem.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-15T14:31:53.813Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PhuongTrinh.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\PhuongTrinh.cs",
+              "RelativeDocumentMoniker": "Math\\PhuongTrinh.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\PhuongTrinh.cs [Design]",
+              "RelativeToolTip": "Math\\PhuongTrinh.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-15T14:29:26.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Hinh.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\Hinh.cs",
+              "RelativeDocumentMoniker": "Math\\Hinh.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\Hinh.cs [Design]",
+              "RelativeToolTip": "Math\\Hinh.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-14T15:53:25.083Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DemNguoc.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\DemNguoc.cs",
+              "RelativeDocumentMoniker": "Math\\DemNguoc.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Math\\Math\\DemNguoc.cs [Design]",
+              "RelativeToolTip": "Math\\DemNguoc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-14T14:26:40.765Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
